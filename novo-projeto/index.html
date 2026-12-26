@@ -62,10 +62,21 @@ body{background:linear-gradient(90deg,rgba(2,12,26,.88),rgba(2,12,26,.64) 52%,rg
 .user{font-weight:900;letter-spacing:.4px}
 @media(max-width:760px){.main{padding:0 12px 20px}.topbar{height:42px;margin-bottom:8px}.head{margin-bottom:9px}.metric{min-height:90px}.workshop-banner{height:150px}}
 
+
+/* Correção visual definitiva: foto limpa da oficina, sem marca d'água nem faixa duplicada */
+body{background:linear-gradient(90deg,rgba(2,12,26,.56),rgba(2,12,26,.34) 48%,rgba(2,12,26,.48)),url('jchacon-bg.jpg') center center/cover fixed no-repeat!important}
+.main{margin:0 auto!important;padding-top:0!important}
+.topbar{margin-top:0!important;margin-bottom:12px!important}
+.page.active{padding-top:0!important}
+.workshop-banner{display:none!important}
+.sidebar{background:linear-gradient(180deg,rgba(3,15,30,.94),rgba(5,22,41,.92))!important}
+.card,.topbar{backdrop-filter:blur(7px);background-color:rgba(5,22,41,.83)}
+@media(max-width:760px){body{background-position:center center;background-attachment:scroll}.main{padding:0 10px 18px!important}.topbar{margin-bottom:9px!important}}
+
 </style>
 </head>
 <body>
-<script>fetch("jchacon-bg.b64").then(r=>{if(!r.ok)throw Error("bg");return r.text()}).then(b=>document.documentElement.style.setProperty("--jch-bg",`url("data:image/jpeg;base64,${b.trim()}")`)).catch(()=>{});</script>
+
 <div class="layout">
 <aside class="sidebar">
  <div class="brand"><div class="brand-mark"><div class="brand-gear">⚙</div><div><div class="brand-name">J <span>CHACON</span></div><div class="brand-sub">OFICINA MECÂNICA</div></div></div><div class="brand-tag">◆ PERFORMANCE ◆ CONFIANÇA ◆</div></div>
