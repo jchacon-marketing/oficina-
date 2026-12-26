@@ -23,65 +23,26 @@ table{width:100%;border-collapse:collapse;min-width:650px}td,th{text-align:left;
 .moneyline{display:flex;justify-content:space-between;align-items:center;gap:10px}.eye{background:#30445f;padding:7px 10px}.mutedbox{color:var(--muted);font-size:13px}.tag{display:inline-block;padding:3px 7px;border-radius:6px;background:#203b58;font-size:12px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{display:block}.side{width:100%;padding:12px}.side nav{display:flex;overflow:auto;gap:4px;margin-top:10px}.side nav button{white-space:nowrap;width:auto}.main{padding:14px}}
 @media(max-width:560px){.grid{grid-template-columns:1fr}.line{grid-template-columns:1fr 1fr}.line .desc,.line .sel{grid-column:1/-1}.head{align-items:flex-start}.big{font-size:21px}.cards{gap:7px}.card{padding:12px}}
-
-/* Marca-d'água nova: monograma JC limpo, sem ilustração */
-body{position:relative;isolation:isolate}
-body:before{
- content:"J C";
- position:fixed;inset:0;z-index:-1;pointer-events:none;
- display:flex;align-items:center;justify-content:center;
- color:rgba(145,177,211,.055);
- font-family:Arial,sans-serif;font-size:clamp(150px,30vw,360px);
- font-weight:900;letter-spacing:-.12em;
- text-shadow:0 0 1px rgba(145,177,211,.05);
-}
-body:after{
- content:"J CHACON  •  OFICINA MECÂNICA";
- position:fixed;left:50%;top:52%;transform:translate(-50%,-50%);
- z-index:-1;pointer-events:none;white-space:nowrap;
- color:rgba(145,177,211,.075);font:800 clamp(15px,2.2vw,25px) Arial,sans-serif;
- letter-spacing:.22em;
-}
-
-/* Ajuda contextual: aparece ao passar o mouse ou focar o controle */
-button[data-tip]{position:relative}
-button[data-tip]:hover::after,
-button[data-tip]:focus-visible::after{
- content:attr(data-tip);position:absolute;z-index:99999;
- left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);
- width:max-content;max-width:min(260px,78vw);white-space:normal;
- padding:8px 10px;border-radius:9px;
- background:#f4f7fb;color:#142238;border:1px solid #9fb4cc;
- box-shadow:0 6px 20px #0009;font-size:12px;font-weight:600;
- line-height:1.35;text-align:center;pointer-events:none;
-}
-.side nav button[data-tip]:hover::after,
-.side nav button[data-tip]:focus-visible::after{
- left:10px;transform:none;bottom:auto;top:calc(100% + 4px);
-}
-@media(hover:none){
- button[data-tip]:focus::after{display:block}
-}
-
+body{position:relative;isolation:isolate}body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:url("data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20900%20650%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2335a5ff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2316d5e5%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M140%20390h95l45-92h250l65%2092h95l35%2090H105z%22/%3E%3Cpath%20d%3D%22M280%20298l55-80h190l55%2080M245%20390l30-92m350%2092-30-92%22/%3E%3Ccircle%20cx%3D%22260%22%20cy%3D%22480%22%20r%3D%2248%22/%3E%3Ccircle%20cx%3D%22640%22%20cy%3D%22480%22%20r%3D%2248%22/%3E%3Cpath%20d%3D%22M390%20135h120m-60-60v120m-55-82%20110%2044m0-44-110%2044%22/%3E%3Cpath%20d%3D%22M385%20180l-65%2065m260-65%2065%2065%22/%3E%3C/g%3E%3Ctext%20x%3D%22450%22%20y%3D%22590%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2272%22%20font-weight%3D%22900%22%20letter-spacing%3D%228%22%20fill%3D%22%2342aaff%22%3EJ%20CHACON%3C/text%3E%3Ctext%20x%3D%22450%22%20y%3D%22628%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2222%22%20letter-spacing%3D%227%22%20fill%3D%22%238ad9ee%22%3EOFICINA%20MEC%C3%82NICA%3C/text%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center center;background-size:min(78vw,900px) auto;opacity:.105}.layout{position:relative;z-index:0}.side{background:rgba(12,27,45,.96)}.card{background:rgba(19,34,56,.94)}.brandmark{font-size:11px;color:#70c9ef;letter-spacing:2px;margin-top:3px}.scanrow{display:flex;gap:7px;align-items:center}.scanrow input{flex:1;min-width:0}.scanbtn{white-space:nowrap;background:#17618d}.category-option{font-weight:700}.scan-modal{position:fixed;inset:0;background:#020914eF;z-index:9999;display:none;align-items:center;justify-content:center;padding:16px}.scan-modal.open{display:flex}.scan-box{width:min(100%,520px);background:#12243a;border:1px solid #3475a8;border-radius:16px;padding:18px}#qrReader{width:100%;min-height:240px;background:#071321;border-radius:10px;overflow:hidden}.watermark-note{color:#6ebfe7;font-size:12px}
 </style>
 </head>
 <body>
 <div class="layout">
 <aside class="side"><div class="logo">J <span>CHACON</span></div><div class="muted">OFICINA MECÂNICA</div><div class="brandmark">◆ PERFORMANCE • CONFIANÇA ◆</div>
 <nav id="nav">
-<button class="on" data-p="home" data-tip="Ver o resumo da oficina, faturamento e indicadores." title="Ver o resumo da oficina, faturamento e indicadores.">▦ Painel</button><button data-p="orders" data-tip="Abrir ordens de serviço, acompanhar serviços e registrar vendas." title="Abrir ordens de serviço, acompanhar serviços e registrar vendas.">▤ Ordens / Vendas</button><button data-p="people" data-tip="Cadastrar e consultar clientes e seus veículos." title="Cadastrar e consultar clientes e seus veículos.">♙ Clientes e veículos</button><button data-p="stock" data-tip="Cadastrar peças, consultar quantidades e movimentar o estoque." title="Cadastrar peças, consultar quantidades e movimentar o estoque.">▣ Estoque e peças</button><button data-p="money" data-tip="Registrar despesas e acompanhar entradas e saídas." title="Registrar despesas e acompanhar entradas e saídas.">R$ Financeiro</button><button data-p="reports" data-tip="Consultar os resultados e relatórios da oficina." title="Consultar os resultados e relatórios da oficina.">▤ Relatórios</button><button data-p="backup" data-tip="Fazer cópia de segurança e configurar os dados na nuvem." title="Fazer cópia de segurança e configurar os dados na nuvem.">⚙ Backup / Nuvem</button>
+<button class="on" data-p="home">▦ Painel</button><button data-p="orders">▤ Ordens / Vendas</button><button data-p="people">♙ Clientes e veículos</button><button data-p="stock">▣ Estoque e peças</button><button data-p="money">R$ Financeiro</button><button data-p="reports">▤ Relatórios</button><button data-p="backup">⚙ Backup / Nuvem</button>
 </nav></aside>
 <main class="main">
-<div class="head"><div><h2 id="title">Painel geral</h2><div class="muted" id="date"></div></div><button onclick="newOrder()" data-tip="Executar: newOrder()." title="Executar: newOrder().">+ Nova ordem</button></div>
+<div class="head"><div><h2 id="title">Painel geral</h2><div class="muted" id="date"></div></div><button onclick="newOrder()">+ Nova ordem</button></div>
 <section id="home">
 <div class="cards">
-<div class="card"><div class="moneyline">Faturamento do mês <button class="eye" onclick="toggleMoney()" data-tip="Executar: toggleMoney()." title="Executar: toggleMoney().">◉</button></div><div class="big money" id="rev">R$ 0,00</div></div>
-<div class="card"><div class="moneyline">Despesas do mês <button class="eye" onclick="toggleMoney()" data-tip="Executar: toggleMoney()." title="Executar: toggleMoney().">◉</button></div><div class="big money" id="exp">R$ 0,00</div></div>
-<div class="card"><div class="moneyline">Resultado do mês <button class="eye" onclick="toggleMoney()" data-tip="Executar: toggleMoney()." title="Executar: toggleMoney().">◉</button></div><div class="big money" id="profit">R$ 0,00</div></div>
+<div class="card"><div class="moneyline">Faturamento do mês <button class="eye" onclick="toggleMoney()">◉</button></div><div class="big money" id="rev">R$ 0,00</div></div>
+<div class="card"><div class="moneyline">Despesas do mês <button class="eye" onclick="toggleMoney()">◉</button></div><div class="big money" id="exp">R$ 0,00</div></div>
+<div class="card"><div class="moneyline">Resultado do mês <button class="eye" onclick="toggleMoney()">◉</button></div><div class="big money" id="profit">R$ 0,00</div></div>
 <div class="card">Ordens em aberto<div class="big" id="open">0</div></div>
 </div>
 <div class="grid"><div class="card"><b>Estoque baixo</b><div id="low" class="muted">Nenhum item cadastrado.</div></div><div class="card"><b>Ordens recentes</b><div id="recent" class="muted">Sem movimentações.</div></div></div>
-<div class="card"><h3>Fechamento de movimentações</h3><div class="toolbar"><button class="secondary" onclick="quickClose('day')" data-tip="Executar: quickClose('day')." title="Executar: quickClose('day').">Hoje</button><button class="secondary" onclick="quickClose('week')" data-tip="Executar: quickClose('week')." title="Executar: quickClose('week').">Esta semana</button><button class="secondary" onclick="quickClose('month')" data-tip="Executar: quickClose('month')." title="Executar: quickClose('month').">Este mês</button><button class="eye" onclick="toggleMoney()" data-tip="Executar: toggleMoney()." title="Executar: toggleMoney().">◉ Ocultar / mostrar valores</button></div><div id="quickResult" class="mutedbox" style="margin-top:12px">Escolha um período para visualizar o fechamento.</div></div>
+<div class="card"><h3>Fechamento de movimentações</h3><div class="toolbar"><button class="secondary" onclick="quickClose('day')">Hoje</button><button class="secondary" onclick="quickClose('week')">Esta semana</button><button class="secondary" onclick="quickClose('month')">Este mês</button><button class="eye" onclick="toggleMoney()">◉ Ocultar / mostrar valores</button></div><div id="quickResult" class="mutedbox" style="margin-top:12px">Escolha um período para visualizar o fechamento.</div></div>
 <div class="note">Os dados podem ser usados localmente. Para sincronizar entre aparelhos, configure a conexão Supabase na área Backup / Nuvem e entre com o mesmo usuário.</div>
 </section>
 
@@ -89,39 +50,39 @@ button[data-tip]:focus-visible::after{
 <div class="card"><div class="field"><label>Buscar ordem, cliente, placa ou peça</label><input id="search" oninput="renderOrders()" placeholder="Digite para pesquisar..."></div><div id="orderTable" class="scroll"></div><details style="margin-top:14px"><summary>Histórico de exclusões</summary><div id="deletedHistory" class="mutedbox"></div></details></div>
 <div id="editor" class="card hidden"><h3 id="formTitle">Nova ordem de serviço</h3><input type="hidden" id="oid">
 <div class="grid"><div class="field"><label>Cliente</label><select id="oc" onchange="vehiclesForOrder()"></select></div><div class="field"><label>Veículo</label><select id="ov"></select></div><div class="field"><label>Data</label><input type="date" id="od"></div><div class="field"><label>Status</label><select id="os"><option>Em andamento</option><option>Aguardando aprovação</option><option>Concluída</option><option>Entregue</option><option>Cancelada</option></select></div></div>
-<h4>Peças utilizadas</h4><div id="parts"></div><button class="secondary" onclick="addPart()" data-tip="Executar: addPart()." title="Executar: addPart().">+ Peça</button>
-<h4>Serviços / mão de obra</h4><div id="services"></div><button class="secondary" onclick="addService()" data-tip="Executar: addService()." title="Executar: addService().">+ Serviço</button>
+<h4>Peças utilizadas</h4><div id="parts"></div><button class="secondary" onclick="addPart()">+ Peça</button>
+<h4>Serviços / mão de obra</h4><div id="services"></div><button class="secondary" onclick="addService()">+ Serviço</button>
 <div class="grid"><div class="field"><label>Verificado, mas não substituído</label><textarea id="checked"></textarea></div><div class="field"><label>Observações / recomendações</label><textarea id="notes"></textarea></div></div>
-<div class="total">Total: <span id="total">R$ 0,00</span></div><div class="actions"><button onclick="saveOrder()" data-tip="Executar: saveOrder()." title="Executar: saveOrder().">Salvar ordem</button><button class="secondary" onclick="whats()" data-tip="Executar: whats()." title="Executar: whats().">Preparar WhatsApp</button><button class="secondary" onclick="closeEditor()" data-tip="Executar: closeEditor()." title="Executar: closeEditor().">Fechar</button></div>
+<div class="total">Total: <span id="total">R$ 0,00</span></div><div class="actions"><button onclick="saveOrder()">Salvar ordem</button><button class="secondary" onclick="whats()">Preparar WhatsApp</button><button class="secondary" onclick="closeEditor()">Fechar</button></div>
 </div></section>
 
 <section id="people" class="hidden">
-<div class="card"><h3>Cadastrar cliente</h3><div class="grid"><div class="field"><label>Nome</label><input id="cn"></div><div class="field"><label>WhatsApp (DDD + número)</label><input id="cp"></div></div><button onclick="addClient()" data-tip="Executar: addClient()." title="Executar: addClient().">Salvar cliente</button></div>
-<div class="card"><h3>Cadastrar veículo</h3><div class="grid"><div class="field"><label>Cliente</label><select id="vc"></select></div><div class="field"><label>Marca</label><input id="vb" placeholder="Ex.: Fiat"></div><div class="field"><label>Modelo / versão</label><input id="vm" placeholder="Ex.: Uno Way 1.0"></div><div class="field"><label>Ano / ano-modelo</label><input id="vy" placeholder="Ex.: 2015/2016"></div><div class="field"><label>Placa</label><input id="vp"></div></div><button onclick="addVehicle()" data-tip="Executar: addVehicle()." title="Executar: addVehicle().">Salvar veículo</button></div>
+<div class="card"><h3>Cadastrar cliente</h3><div class="grid"><div class="field"><label>Nome</label><input id="cn"></div><div class="field"><label>WhatsApp (DDD + número)</label><input id="cp"></div></div><button onclick="addClient()">Salvar cliente</button></div>
+<div class="card"><h3>Cadastrar veículo</h3><div class="grid"><div class="field"><label>Cliente</label><select id="vc"></select></div><div class="field"><label>Marca</label><input id="vb" placeholder="Ex.: Fiat"></div><div class="field"><label>Modelo / versão</label><input id="vm" placeholder="Ex.: Uno Way 1.0"></div><div class="field"><label>Ano / ano-modelo</label><input id="vy" placeholder="Ex.: 2015/2016"></div><div class="field"><label>Placa</label><input id="vp"></div></div><button onclick="addVehicle()">Salvar veículo</button></div>
 <div class="card"><h3>Cadastro e histórico</h3><div id="peopleTable"></div></div></section>
 
 <section id="stock" class="hidden">
 <div class="card"><h3>Cadastrar peça / produto</h3><div class="grid">
-<div class="field"><label>Descrição da peça</label><input id="pn"></div><div class="field"><label>Código / referência</label><div class="scanrow"><input id="pcode" placeholder="Código da peça"><button type="button" class="scanbtn" onclick="openScanner('product')" data-tip="Executar: openScanner('product')." title="Executar: openScanner('product').">▦ Ler QR</button></div></div><div class="field"><label>Categoria</label><select id="pcat"><option value="">Selecione uma categoria</option><option value="Óleos e filtros">🛢️ Óleos e filtros</option><option value="Motor">⚙️ Motor</option><option value="Freios">🛑 Freios</option><option value="Suspensão">🚘 Suspensão</option><option value="Elétrica">⚡ Elétrica</option><option value="Arrefecimento">🌡️ Arrefecimento</option><option value="Transmissão">🔩 Transmissão</option><option value="Embreagem">🧰 Embreagem</option><option value="Direção">🛞 Direção</option><option value="Acessórios">✨ Acessórios</option><option value="Outros">📦 Outros</option></select></div><div class="field"><label>Fornecedor</label><input id="ps"></div><div class="field"><label>Custo unitário</label><input id="pc" type="number" min="0" step=".01"></div><div class="field"><label>Preço de venda</label><input id="pp" type="number" min="0" step=".01"></div><div class="field"><label>Quantidade inicial</label><input id="pq" type="number" min="0" value="0"></div><div class="field"><label>Alerta estoque baixo</label><input id="pm" type="number" min="0" value="2"></div><div class="field" style="grid-column:1/-1"><label>Aplicação / veículos compatíveis (marca, modelo, ano). Separe por vírgula.</label><input id="pfit" placeholder="Ex.: Fiat Uno 2010-2016, Palio 1.4 2012-2015"></div>
-</div><button onclick="addProduct()" data-tip="Executar: addProduct()." title="Executar: addProduct().">Cadastrar peça</button></div>
-<div class="card"><h3>Entrada / reposição</h3><div class="grid"><div class="field"><label>Peça</label><select id="ep"></select></div><div class="field"><label>Quantidade recebida</label><input id="eq" type="number" min="1" value="1"></div></div><button onclick="entry()" data-tip="Executar: entry()." title="Executar: entry().">Registrar entrada</button></div>
-<div class="card"><h3>Pesquisar estoque</h3><div class="scanrow"><input id="stockSearch" oninput="renderStock()" placeholder="Peça, código, categoria, veículo compatível..."><button class="scanbtn" onclick="openScanner('search')" data-tip="Executar: openScanner('search')." title="Executar: openScanner('search').">▦ Ler QR</button></div><div id="stockTable" class="scroll"></div></div>
+<div class="field"><label>Descrição da peça</label><input id="pn"></div><div class="field"><label>Código / referência</label><div class="scanrow"><input id="pcode" placeholder="Código da peça"><button type="button" class="scanbtn" onclick="openScanner('product')">▦ Ler QR</button></div></div><div class="field"><label>Categoria</label><select id="pcat"><option value="">Selecione uma categoria</option><option value="Óleos e filtros">🛢️ Óleos e filtros</option><option value="Motor">⚙️ Motor</option><option value="Freios">🛑 Freios</option><option value="Suspensão">🚘 Suspensão</option><option value="Elétrica">⚡ Elétrica</option><option value="Arrefecimento">🌡️ Arrefecimento</option><option value="Transmissão">🔩 Transmissão</option><option value="Embreagem">🧰 Embreagem</option><option value="Direção">🛞 Direção</option><option value="Acessórios">✨ Acessórios</option><option value="Outros">📦 Outros</option></select></div><div class="field"><label>Fornecedor</label><input id="ps"></div><div class="field"><label>Custo unitário</label><input id="pc" type="number" min="0" step=".01"></div><div class="field"><label>Preço de venda</label><input id="pp" type="number" min="0" step=".01"></div><div class="field"><label>Quantidade inicial</label><input id="pq" type="number" min="0" value="0"></div><div class="field"><label>Alerta estoque baixo</label><input id="pm" type="number" min="0" value="2"></div><div class="field" style="grid-column:1/-1"><label>Aplicação / veículos compatíveis (marca, modelo, ano). Separe por vírgula.</label><input id="pfit" placeholder="Ex.: Fiat Uno 2010-2016, Palio 1.4 2012-2015"></div>
+</div><button onclick="addProduct()">Cadastrar peça</button></div>
+<div class="card"><h3>Entrada / reposição</h3><div class="grid"><div class="field"><label>Peça</label><select id="ep"></select></div><div class="field"><label>Quantidade recebida</label><input id="eq" type="number" min="1" value="1"></div></div><button onclick="entry()">Registrar entrada</button></div>
+<div class="card"><h3>Pesquisar estoque</h3><div class="scanrow"><input id="stockSearch" oninput="renderStock()" placeholder="Peça, código, categoria, veículo compatível..."><button class="scanbtn" onclick="openScanner('search')">▦ Ler QR</button></div><div id="stockTable" class="scroll"></div></div>
 </section>
 
-<section id="money" class="hidden"><div class="card"><h3>Registrar despesa</h3><div class="grid"><div class="field"><label>Descrição</label><input id="ed"></div><div class="field"><label>Valor</label><input id="ev" type="number" min="0" step=".01"></div><div class="field"><label>Data</label><input id="edate" type="date"></div></div><button onclick="addExpense()" data-tip="Executar: addExpense()." title="Executar: addExpense().">Lançar despesa</button></div>
+<section id="money" class="hidden"><div class="card"><h3>Registrar despesa</h3><div class="grid"><div class="field"><label>Descrição</label><input id="ed"></div><div class="field"><label>Valor</label><input id="ev" type="number" min="0" step=".01"></div><div class="field"><label>Data</label><input id="edate" type="date"></div></div><button onclick="addExpense()">Lançar despesa</button></div>
 <div class="card"><h3>Movimentações / despesas</h3><div id="expenseTable" class="scroll"></div></div></section>
 
-<section id="reports" class="hidden"><div class="card"><h3>Relatório por período</h3><div class="grid"><div class="field"><label>De</label><input id="from" type="date"></div><div class="field"><label>Até</label><input id="to" type="date"></div></div><button onclick="report()" data-tip="Executar: report()." title="Executar: report().">Gerar relatório</button><div id="reportResult"></div><div class="actions"><button class="secondary" onclick="csv()" data-tip="Executar: csv()." title="Executar: csv().">Exportar ordens CSV</button></div></div></section>
+<section id="reports" class="hidden"><div class="card"><h3>Relatório por período</h3><div class="grid"><div class="field"><label>De</label><input id="from" type="date"></div><div class="field"><label>Até</label><input id="to" type="date"></div></div><button onclick="report()">Gerar relatório</button><div id="reportResult"></div><div class="actions"><button class="secondary" onclick="csv()">Exportar ordens CSV</button></div></div></section>
 
 <section id="backup" class="hidden">
-<div class="card"><h3>Backup e restauração</h3><p class="muted">Baixe uma cópia de segurança dos clientes, veículos, estoque, ordens e despesas.</p><button onclick="backup()" data-tip="Executar: backup()." title="Executar: backup().">Baixar backup JSON</button><div class="field"><label>Restaurar backup JSON</label><input type="file" accept=".json" onchange="restore(event)"></div></div>
+<div class="card"><h3>Backup e restauração</h3><p class="muted">Baixe uma cópia de segurança dos clientes, veículos, estoque, ordens e despesas.</p><button onclick="backup()">Baixar backup JSON</button><div class="field"><label>Restaurar backup JSON</label><input type="file" accept=".json" onchange="restore(event)"></div></div>
 <div class="card"><h3>Sincronização online (Supabase)</h3><p class="muted">Configure uma vez e use o mesmo login nos aparelhos. Os dados serão sincronizados na nuvem.</p>
 <div class="grid"><div class="field"><label>URL do projeto Supabase</label><input id="sburl" placeholder="https://SEU-PROJETO.supabase.co"></div><div class="field"><label>Chave publishable / anon</label><input id="sbkey" placeholder="sb_publishable_... ou chave anon"></div><div class="field"><label>E-mail</label><input id="sbemail" type="email"></div><div class="field"><label>Senha</label><input id="sbpass" type="password"></div></div>
-<div class="actions"><button onclick="connectCloud()" data-tip="Executar: connectCloud()." title="Executar: connectCloud().">Conectar / entrar</button><button class="secondary" onclick="registerCloud()" data-tip="Executar: registerCloud()." title="Executar: registerCloud().">Criar usuário</button><button class="secondary" onclick="syncCloud()" data-tip="Executar: syncCloud()." title="Executar: syncCloud().">Sincronizar agora</button><button class="danger" onclick="logoutCloud()" data-tip="Executar: logoutCloud()." title="Executar: logoutCloud().">Sair</button></div><p id="cloudStatus" class="muted">Nuvem não configurada.</p>
+<div class="actions"><button onclick="connectCloud()">Conectar / entrar</button><button class="secondary" onclick="registerCloud()">Criar usuário</button><button class="secondary" onclick="syncCloud()">Sincronizar agora</button><button class="danger" onclick="logoutCloud()">Sair</button></div><p id="cloudStatus" class="muted">Nuvem não configurada.</p>
 <div class="note">Antes de usar, crie a tabela e as políticas de segurança usando o arquivo SQL que acompanha este projeto. Não compartilhe sua senha. A chave publishable pode ficar no navegador; nunca coloque chave service_role aqui. O leitor de QR Code precisa de HTTPS e permissão da câmera.</div>
 </div></section>
 </main></div>
-<div id="scanModal" class="scan-modal" role="dialog" aria-modal="true" aria-label="Leitor de QR Code e código de barras"><div class="scan-box"><div class="subhead"><h3>Leitor de QR Code / código</h3><button class="danger" onclick="closeScanner()" data-tip="Executar: closeScanner()." title="Executar: closeScanner().">Fechar</button></div><p class="muted">Aponte a câmera para o QR Code ou código de barras da peça.</p><div id="qrReader"></div><p id="scanStatus" class="muted">Aguardando câmera...</p><div class="field"><label>Ou digite o código manualmente</label><div class="scanrow"><input id="manualCode" placeholder="Código / referência"><button onclick="useManualCode()" data-tip="Executar: useManualCode()." title="Executar: useManualCode().">Usar código</button></div></div></div></div>
+<div id="scanModal" class="scan-modal" role="dialog" aria-modal="true" aria-label="Leitor de QR Code e código de barras"><div class="scan-box"><div class="subhead"><h3>Leitor de QR Code / código</h3><button class="danger" onclick="closeScanner()">Fechar</button></div><p class="muted">Aponte a câmera para o QR Code ou código de barras da peça.</p><div id="qrReader"></div><p id="scanStatus" class="muted">Aguardando câmera...</p><div class="field"><label>Ou digite o código manualmente</label><div class="scanrow"><input id="manualCode" placeholder="Código / referência"><button onclick="useManualCode()">Usar código</button></div></div></div></div>
 
 <script src=""https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -133,4 +94,15 @@ function saveLocal(){localStorage.setItem('jchacon',JSON.stringify(d))}
 function save(){saveLocal();render();scheduleSync()}
 function scheduleSync(){if(supabase&&cloudUser){clearTimeout(syncTimer);syncTimer=setTimeout(()=>syncCloud(true),1200)}}
 function go(p){document.querySelectorAll('main section').forEach(x=>x.classList.add('hidden'));$(p).classList.remove('hidden');document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));$('title').textContent=({home:'Painel geral',orders:'Ordens de serviço e vendas',people:'Clientes e veículos',stock:'Controle de estoque',money:'Financeiro',reports:'Relatórios',backup:'Backup e nuvem'})[p]}
-document.querySelectorAll(
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>go(b.dataset.p));
+$('date').textContent=new Date().toLocaleDateString('pt-BR',{dateStyle:'full'});
+const client=id=>d.clients.find(x=>x.id===id)?.name||'Cliente';
+const vehicle=id=>{let v=d.vehicles.find(x=>x.id===id);return v?[v.brand,v.model,v.year,v.plate].filter(Boolean).join(' · '):'Veículo'};
+const total=o=>(o.parts||[]).reduce((s,x)=>s+x.qty*x.price,0)+(o.services||[]).reduce((s,x)=>s+x.qty*x.price,0);
+function addClient(){if(!$('cn').value.trim())return alert('Informe o nome do cliente.');d.clients.push({id:Date.now(),name:$('cn').value.trim(),phone:$('cp').value.trim()});$('cn').value=$('cp').value='';save()}
+function addVehicle(){if(!$('vc').value)return alert('Cadastre um cliente primeiro.');d.vehicles.push({id:Date.now(),client:+$('vc').value,brand:$('vb').value.trim(),model:$('vm').value.trim(),year:$('vy').value.trim(),plate:$('vp').value.toUpperCase().trim()});['vb','vm','vy','vp'].forEach(x=>$(x).value='');save()}
+function addProduct(){if(!$('pn').value.trim())return alert('Informe a descrição da peça.');d.products.push({id:Date.now(),name:$('pn').value.trim(),code:$('pcode').value.trim(),category:$('pcat').value.trim(),fit:$('pfit').value.trim(),supplier:$('ps').value.trim(),cost:+$('pc').value,price:+$('pp').value,qty:Math.max(0,+$('pq').value),min:Math.max(0,+$('pm').value)});['pn','pcode','pcat','pfit','ps','pc','pp'].forEach(x=>$(x).value='');$('pq').value=0;$('pm').value=2;save()}
+function movement(type,description,qty,ref){d.movements.push({id:Date.now()+Math.random(),date:today(),type,description,qty,ref})}
+function categoryIcon(category){return ({'Óleos e filtros':'🛢️','Motor':'⚙️','Freios':'🛑','Suspensão':'🚘','Elétrica':'⚡','Arrefecimento':'🌡️','Transmissão':'🔩','Embreagem':'🧰','Direção':'🛞','Acessórios':'✨','Outros':'📦'})[category]||'📦'}
+let qrScanner=null,scanTarget='product';
+async function openScanner(target='product'){scanTarget=target;$('scanModal').classList.
