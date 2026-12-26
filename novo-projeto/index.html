@@ -83,6 +83,43 @@ body{background-image:linear-gradient(90deg,rgba(2,12,26,.48),rgba(2,12,26,.34) 
 }
 
 </style>
+
+<style id="jchacon-final-layout-fix">
+html{background:#020b17!important}
+body{position:relative;isolation:isolate;background:transparent!important;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(90deg,rgba(2,12,26,.48),rgba(2,12,26,.36) 52%,rgba(2,12,26,.48)),url("./jchacon-bg.jpg");background-position:center center;background-size:cover;background-repeat:no-repeat}
+.layout{min-height:100vh;background:transparent!important}
+.main{margin-left:auto;margin-right:auto}
+.card{background:rgba(4,18,35,.80)!important;backdrop-filter:blur(3px)}
+.summary{background:linear-gradient(105deg,rgba(5,22,42,.88),rgba(5,22,42,.68))!important}
+.sidebar{background:rgba(3,15,30,.94)!important}
+@media(max-width:1000px){
+ .layout{display:block!important}
+ .sidebar{position:relative!important;top:auto!important;width:100%!important;height:auto!important;min-height:0!important;flex:0 0 auto!important;padding:9px 12px!important;border-right:0!important;border-bottom:1px solid #168fe8!important}
+ .brand{padding:3px 4px 8px!important}
+ .brand-mark{justify-content:center!important}
+ .brand-gear{font-size:32px!important}
+ .brand-name{font-size:23px!important}
+ .brand-sub{font-size:8px!important}
+ .brand-tag,.sidebar-bottom,.navtip{display:none!important}
+ .nav{display:flex!important;overflow-x:auto!important;gap:5px!important;margin:4px 0 0!important;padding:0 0 5px!important}
+ .nav button{width:auto!important;min-width:max-content!important;min-height:40px!important;flex:0 0 auto!important;padding:8px 11px!important;font-size:11px!important}
+ .main{width:100%!important;max-width:none!important;margin:0!important;padding:0 12px 24px!important}
+ .topbar{margin:0 -12px 10px!important;padding:0 12px!important;height:43px!important}
+ .head{margin-bottom:10px!important}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .metric{min-height:94px!important;padding:10px!important;gap:8px!important}
+ .metric-icon{width:44px!important;height:44px!important;flex-basis:44px!important;font-size:21px!important}
+ .metric-value{font-size:20px!important}
+ .metric-label{font-size:11px!important}
+ .metric-foot{font-size:9px!important}
+ .dashboard-grid{grid-template-columns:1fr!important;gap:8px!important;margin-top:9px!important}
+ .summary{grid-template-columns:1fr!important;margin-top:9px!important}
+ .summary-brand{display:none!important}
+ .workshop-banner{height:150px!important;background-size:cover!important}
+ .footer-strip{gap:9px!important;font-size:10px!important}
+}
+</style>
 </head>
 <body>
 
