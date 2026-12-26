@@ -44,9 +44,28 @@ body{background:linear-gradient(90deg,rgba(1,10,22,.96),rgba(2,14,29,.72) 55%,rg
 @keyframes pageIn{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}
 @media(max-width:1050px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar{width:220px;flex-basis:220px}.main{padding-left:16px;padding-right:16px}}
 @media(max-width:700px){.layout{display:block}.sidebar{position:relative;width:100%;height:auto;padding:10px}.brand{padding:4px 4px 10px}.brand-mark{display:flex;align-items:center;justify-content:center;gap:10px}.brand-gear{font-size:35px}.brand-name{font-size:24px}.nav{display:flex;overflow-x:auto;padding-bottom:5px}.nav button{min-width:max-content;min-height:42px}.sidebar-bottom{display:none}.main{padding:0 11px 22px}.topbar{margin:0 -11px 15px;padding:0 12px}.head h1{font-size:24px}.head p{font-size:12px}.cards{gap:8px}.metric{min-height:105px;padding:10px;gap:8px}.metric-icon{width:44px;height:44px;flex-basis:44px;font-size:21px}.metric-value{font-size:20px}.metric-label{font-size:11px}.metric-foot{font-size:9px}.dashboard-grid{grid-template-columns:1fr}.summary{grid-template-columns:1fr}.summary-brand{display:none}.workshop-banner{height:155px}.footer-strip{gap:10px;font-size:11px}}
+
+/* Ajuste visual solicitado: fundo da referência e painel mais compacto */
+:root{--jch-bg:none}
+body{background:linear-gradient(90deg,rgba(2,12,26,.88),rgba(2,12,26,.64) 52%,rgba(2,12,26,.76)),var(--jch-bg) center/cover fixed no-repeat,#020b17}
+.main{max-width:1500px;padding:0 18px 22px}
+.topbar{height:48px;margin-bottom:9px;padding-left:18px;padding-right:18px}
+.head{margin-bottom:11px}
+.head h1{font-size:29px}
+.cards{gap:12px}
+.metric{min-height:116px;padding:13px}
+.dashboard-grid{margin-top:12px;gap:12px}
+.dashboard-grid>.card{min-height:145px}
+.summary{margin-top:12px;min-height:105px}
+.workshop-banner{height:190px;margin-top:12px;background-image:linear-gradient(90deg,rgba(2,12,26,.08),rgba(2,12,26,.12)),var(--jch-bg);background-position:center;background-size:cover}
+.footer-strip{margin-top:10px;padding:10px 14px}
+.user{font-weight:900;letter-spacing:.4px}
+@media(max-width:760px){.main{padding:0 12px 20px}.topbar{height:42px;margin-bottom:8px}.head{margin-bottom:9px}.metric{min-height:90px}.workshop-banner{height:150px}}
+
 </style>
 </head>
 <body>
+<script>fetch("jchacon-bg.b64").then(r=>{if(!r.ok)throw Error("bg");return r.text()}).then(b=>document.documentElement.style.setProperty("--jch-bg",`url("data:image/jpeg;base64,${b.trim()}")`)).catch(()=>{});</script>
 <div class="layout">
 <aside class="sidebar">
  <div class="brand"><div class="brand-mark"><div class="brand-gear">⚙</div><div><div class="brand-name">J <span>CHACON</span></div><div class="brand-sub">OFICINA MECÂNICA</div></div></div><div class="brand-tag">◆ PERFORMANCE ◆ CONFIANÇA ◆</div></div>
